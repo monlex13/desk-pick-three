@@ -4,6 +4,9 @@ var I18N = {
   rtl: ["ar", "he", "fa"],
   t: {
   "en": {
+    "filter_os": "All systems",
+    "filter_where": "Internet",
+    "filter_mode": "Input",
     "program": "Program",
     "system": "System",
     "sub": "Free alternatives to Skydive",
@@ -47,10 +50,13 @@ var I18N = {
     "unknown": "Unspecified"
   },
   "ru": {
+    "filter_os": "Система",
+    "filter_where": "Интернет",
+    "filter_mode": "Ввод",
     "program": "Программа",
     "system": "Система",
-    "sub": "Бесплатные альтернативы Skydive",
-    "intro": "Skydive помогает управлять компьютером голосом. Здесь можно выбрать помощника под свою систему, в том числе для работы без интернета.",
+    "sub": "Чем заменить Skydive?",
+    "intro": "Выберите бесплатного помощника для управления компьютером голосом или текстом.",
     "top": "Лидеры по звездам",
     "all": "Все помощники",
     "star": "Поставить звезду на GitHub",
@@ -90,6 +96,9 @@ var I18N = {
     "unknown": "Не указано"
   },
   "de": {
+    "filter_os": "System",
+    "filter_where": "Internet",
+    "filter_mode": "Eingabe",
     "program": "Programm",
     "system": "System",
     "sub": "Kostenlose Alternativen zu Skydive",
@@ -133,6 +142,9 @@ var I18N = {
     "unknown": "Keine Angabe"
   },
   "fr": {
+    "filter_os": "Système",
+    "filter_where": "Internet",
+    "filter_mode": "Saisie",
     "program": "Programme",
     "system": "Système",
     "sub": "Alternatives gratuites à Skydive",
@@ -176,6 +188,9 @@ var I18N = {
     "unknown": "Non précisé"
   },
   "es": {
+    "filter_os": "Sistema",
+    "filter_where": "Internet",
+    "filter_mode": "Entrada",
     "program": "Programa",
     "system": "Sistema",
     "sub": "Alternativas gratuitas a Skydive",
@@ -219,6 +234,9 @@ var I18N = {
     "unknown": "Sin especificar"
   },
   "it": {
+    "filter_os": "Sistema",
+    "filter_where": "Internet",
+    "filter_mode": "Input",
     "program": "Programma",
     "system": "Sistema",
     "sub": "Alternative gratuite a Skydive",
@@ -262,6 +280,9 @@ var I18N = {
     "unknown": "Non indicato"
   },
   "pt": {
+    "filter_os": "Sistema",
+    "filter_where": "Internet",
+    "filter_mode": "Entrada",
     "program": "Programa",
     "system": "Sistema",
     "sub": "Alternativas gratuitas ao Skydive",
@@ -305,6 +326,9 @@ var I18N = {
     "unknown": "Não informado"
   },
   "nl": {
+    "filter_os": "Systeem",
+    "filter_where": "Internet",
+    "filter_mode": "Invoer",
     "program": "Programma",
     "system": "Systeem",
     "sub": "Gratis alternatieven voor Skydive",
@@ -348,6 +372,9 @@ var I18N = {
     "unknown": "Onbekend"
   },
   "pl": {
+    "filter_os": "System",
+    "filter_where": "Internet",
+    "filter_mode": "Sterowanie",
     "program": "Program",
     "system": "System",
     "sub": "Darmowe alternatywy dla Skydive",
@@ -391,6 +418,9 @@ var I18N = {
     "unknown": "Brak danych"
   },
   "uk": {
+    "filter_os": "Система",
+    "filter_where": "Інтернет",
+    "filter_mode": "Введення",
     "program": "Програма",
     "system": "Система",
     "sub": "Безкоштовні альтернативи Skydive",
@@ -434,6 +464,9 @@ var I18N = {
     "unknown": "Не вказано"
   },
   "tr": {
+    "filter_os": "Sistem",
+    "filter_where": "İnternet",
+    "filter_mode": "Giriş",
     "program": "Program",
     "system": "Sistem",
     "sub": "Ücretsiz Skydive alternatifleri",
@@ -477,6 +510,9 @@ var I18N = {
     "unknown": "Belirtilmedi"
   },
   "ar": {
+    "filter_os": "النظام",
+    "filter_where": "الإنترنت",
+    "filter_mode": "الإدخال",
     "program": "البرنامج",
     "system": "النظام",
     "sub": "بدائل مجانية لـ Skydive",
@@ -520,6 +556,9 @@ var I18N = {
     "unknown": "غير محدد"
   },
   "he": {
+    "filter_os": "מערכת",
+    "filter_where": "אינטרנט",
+    "filter_mode": "קלט",
     "program": "תוכנית",
     "system": "מערכת",
     "sub": "חלופות חינמיות ל־Skydive",
@@ -563,6 +602,9 @@ var I18N = {
     "unknown": "לא צוין"
   },
   "fa": {
+    "filter_os": "سیستم",
+    "filter_where": "اینترنت",
+    "filter_mode": "ورودی",
     "program": "برنامه",
     "system": "سیستم",
     "sub": "جایگزین‌های رایگان Skydive",
@@ -606,6 +648,9 @@ var I18N = {
     "unknown": "نامشخص"
   },
   "hi": {
+    "filter_os": "सिस्टम",
+    "filter_where": "इंटरनेट",
+    "filter_mode": "इनपुट",
     "program": "प्रोग्राम",
     "system": "सिस्टम",
     "sub": "Skydive के मुफ्त विकल्प",
@@ -649,6 +694,9 @@ var I18N = {
     "unknown": "निर्दिष्ट नहीं"
   },
   "zh": {
+    "filter_os": "系统",
+    "filter_where": "网络",
+    "filter_mode": "输入方式",
     "program": "程序",
     "system": "系统",
     "sub": "Skydive 免费替代方案",
@@ -692,6 +740,9 @@ var I18N = {
     "unknown": "未注明"
   },
   "ja": {
+    "filter_os": "システム",
+    "filter_where": "ネット接続",
+    "filter_mode": "入力方法",
     "program": "アプリ",
     "system": "システム",
     "sub": "Skydive の無料代替アプリ",
@@ -735,6 +786,9 @@ var I18N = {
     "unknown": "記載なし"
   },
   "ko": {
+    "filter_os": "시스템",
+    "filter_where": "인터넷",
+    "filter_mode": "입력 방식",
     "program": "프로그램",
     "system": "시스템",
     "sub": "Skydive 무료 대안",
@@ -778,6 +832,9 @@ var I18N = {
     "unknown": "미표기"
   },
   "id": {
+    "filter_os": "Sistem",
+    "filter_where": "Internet",
+    "filter_mode": "Input",
     "program": "Program",
     "system": "Sistem",
     "sub": "Alternatif gratis untuk Skydive",
@@ -821,6 +878,9 @@ var I18N = {
     "unknown": "Tidak disebutkan"
   },
   "vi": {
+    "filter_os": "Hệ điều hành",
+    "filter_where": "Internet",
+    "filter_mode": "Nhập liệu",
     "program": "Ứng dụng",
     "system": "Hệ thống",
     "sub": "Lựa chọn miễn phí thay Skydive",
@@ -864,6 +924,9 @@ var I18N = {
     "unknown": "Chưa rõ"
   },
   "sv": {
+    "filter_os": "System",
+    "filter_where": "Internet",
+    "filter_mode": "Inmatning",
     "program": "Program",
     "system": "System",
     "sub": "Gratis alternativ till Skydive",

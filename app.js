@@ -19,21 +19,20 @@
     return I.t[cand] ? cand : "en";
   }
   function choices(box, key, items) {
-    box.textContent = "";
-    items.forEach(function (it) {
-      var b = el("button", t(it[1]));
-      b.type = "button";
-      b.setAttribute("aria-pressed", String(prefs[key] === it[0]));
-      b.addEventListener("click", function () {
-        prefs[key] = it[0];
-        if (prefs.os && prefs.mode && prefs.where) {
-          location.hash = [prefs.os, prefs.where, prefs.mode].join("/");
-        }
-        render();
-        box.querySelector('[aria-pressed="true"]').focus({preventScroll:true});
-      });
-      box.appendChild(b);
-    });
+    box.replaceChildren(new Option(t("filter_" + key), ""));
+    box.setAttribute("aria-label", t("q" + key));
+    for (const [value, label] of items) box.add(new Option(t(label), value));
+    box.value = prefs[key] || "";
+    box.previousElementSibling.textContent = box.selectedOptions[0].textContent;
+    box.onchange = function () {
+      prefs[key] = box.value || null;
+      if (prefs.os && prefs.mode && prefs.where) {
+        location.hash = [prefs.os, prefs.where, prefs.mode].join("/");
+      } else if (location.hash) {
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+      render();
+    };
   }
   function systems(p) {
     return p.os.map(key => t({macos:"mac", windows:"win", linux:"lin"}[key])).join(" · ");
@@ -49,32 +48,52 @@
   function count(p) {
     return "★ " + p.stars.count.toLocaleString(lang);
   }
-  function card(p) {
+  const ruLeaders = {
+      "walidboulanouar-freefall": "Подсказывает, куда нажать, или действует за вас в выбранном приложении.",
+      "saadkamal-opensky": "Находит элементы на экране и выполняет голосовые команды.",
+      "lymvista-deskdive": "Подсвечивает цель на экране. Вы сами управляете мышью."
+    };
+  function card(p, index) {
     const c = el("article", null, "card");
     const head = el("div", null, "title");
     const stars = el("span", count(p), "score");
     stars.title = t("stars") + " " + p.stars.date;
     head.append(el("h3", p.name), stars);
-    const summary = el("p", p.summary);
-    summary.lang = "en";
-    summary.dir = "ltr";
-    c.append(head, summary, el("p", systems(p), "systems"),
-      el("p", p.local ? t("local") : t("unverified"), p.local ? "offline" : "muted"));
+    const ru = lang === "ru" && Object.hasOwn(ruLeaders, p.id) && ruLeaders[p.id];
+    const summary = el("p", ru || p.summary, "summary");
+    if (!ru) { summary.lang = "en"; summary.dir = "ltr"; }
+    c.append(head);
+    if (index === 0 && p.demo) {
+      const preview = link(t("demo"), p.demo, p.name);
+      preview.className = "preview";
+      preview.replaceChildren($("preview").content.cloneNode(true));
+      c.append(preview);
+    }
+    c.append(summary);
     const cost = el("p", p.models_price.note, "cost");
     cost.lang = "en";
     cost.dir = "ltr";
-    c.append(cost);
+
     const more = el("details");
     const r = p.requirements, hardware = [];
     if (r.ram_gb != null) hardware.push("RAM " + r.ram_gb + " GB");
     if (r.disk_gb != null) hardware.push(r.disk_gb + " GB");
     if (r.gpu != null) hardware.push(t("gpu") + " " + t({none:"gnone", optional:"gopt", required:"greq"}[r.gpu]));
     if (r.notes) hardware.push(r.notes);
-    more.append(el("summary", t("req")), el("p", hardware.join(" · ") || t("unknown")),
+    more.append(el("summary", t("req")), el("p", p.local ? t("local") : t("unverified")), cost, el("p", hardware.join(" · ") || t("unknown")),
       el("p", t("price") + " · " + t(p.models_price.kind)), el("p", t("lic") + " · " + p.license));
     const links = el("div", null, "links");
-    links.append(link(t("link"), p.url, p.name));
-    if (p.demo) links.append(link(t("demo"), p.demo, p.name));
+    links.append(el("span", systems(p), "systems"));
+    const project = link(p.name, p.url, "");
+    project.textContent = p.name;
+    head.firstChild.replaceChildren(project);
+    if (p.demo) {
+      const demo = link(t("demo"), p.demo, p.name);
+      demo.className = "demo";
+      links.append(demo);
+    } else {
+      links.append(link(t("link"), p.url, p.name));
+    }
     c.append(more, links);
     return c;
   }
@@ -102,9 +121,10 @@
     $("intro").textContent = t("intro");
     $("reset").textContent = t("reset");
     $("reset").hidden = !prefs.os && !prefs.mode && !prefs.where;
-    $("add").textContent = "+ " + t("contrib");
-    $("star").textContent = "☆ " + t("star");
-    $("q-os").textContent = t("qos"); $("q-where").textContent = t("qwhere"); $("q-mode").textContent = t("qmode");
+    $("add-mobile").textContent = $("add").textContent = "+ " + t("contrib");
+    $("star").setAttribute("aria-label", t("star"));
+    $("star").replaceChildren(el("span", "☆ " + t("star"), "full"), el("span", "☆ GitHub", "short"));
+    $("asof").textContent = "";
     $("h-res").textContent = ($("reset").hidden ? t("top") : t("res")); $("h-contrib").textContent = t("contrib");
     $("b-build").textContent = t("build"); $("b-copy").textContent = t("copy");
     choices($("o-os"), "os", [["windows", "win"], ["macos", "mac"], ["linux", "lin"]]);
@@ -121,8 +141,8 @@
     var res = T.match(programs, { os: prefs.os, strictLocal: prefs.where === "local", mode: prefs.mode });
     if (!res.length) { msg.textContent = t("none"); msg.hidden = false; return; }
     const date = res.every(p => p.stars.date === res[0].stars.date) ? res[0].stars.date : null;
-    if (date) $("h-res").append(el("small", t("stars") + " " + date));
-    res.forEach(function (p) { box.appendChild(card(p)); });
+    if (date) $("asof").textContent = t("stars") + " " + date;
+    res.forEach(function (p, index) { box.appendChild(card(p, index)); });
   }
   function getJSON(path) {
     return fetch(path, { credentials: "omit" }).then(function (r) {
@@ -163,20 +183,22 @@
     };
   }
   function init() {
-    $("add").hidden = false;
+    $("add-mobile").hidden = $("add").hidden = false;
+    $("add-mobile").onclick = () => $("add").click();
     $("contrib").hidden = true;
     $("add").addEventListener("click", function () {
       $("contrib").hidden = false;
       $("contrib").open = !$("contrib").open;
+      if ($("contrib").open) $("contrib").querySelector("summary").focus();
     });
     $("contrib").addEventListener("toggle", function () {
-      $("add").setAttribute("aria-expanded", String($("contrib").open));
+      for (const id of ["add","add-mobile"]) $(id).setAttribute("aria-expanded", String($("contrib").open));
       $("contrib").hidden = !$("contrib").open;
     });
     $("reset").addEventListener("click", function () {
       history.replaceState(null, "", location.pathname + location.search);
       readLink();
-      $("o-os").firstChild.focus({preventScroll:true});
+      $("o-os").focus({preventScroll:true});
     });
     var sel = $("lang");
     Object.keys(I.t).forEach(function (k) { var o = el("option", I.names[k]); o.value = k; sel.appendChild(o); });
