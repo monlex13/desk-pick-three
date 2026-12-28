@@ -1,0 +1,30 @@
+{
+  "id": "web-casa-divemakeup",
+  "name": "DiveMakeup",
+  "url": "https://github.com/web-casa/divemakeup#readme",
+  "license": "Apache-2.0",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "modes": [
+    "voice"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Go desktop application. Live voice needs a compatible provider."
+  },
+  "stars": {
+    "count": 1535,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Local planning is possible. Check live voice costs separately."
+  },
+  "summary": "Choose a visual hint to follow a task one step at a time."
+}

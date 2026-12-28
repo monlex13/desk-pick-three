@@ -1,0 +1,28 @@
+{
+  "id": "bigai-nlco-doppio",
+  "name": "Doppio",
+  "url": "https://github.com/bigai-nlco/Doppio#readme",
+  "license": "MIT",
+  "os": [
+    "macos"
+  ],
+  "modes": [
+    "voice"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Mac with screen recording and accessibility permissions."
+  },
+  "stars": {
+    "count": 141,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "unknown",
+    "note": "Configure the decision and speech providers separately."
+  },
+  "summary": "Interrupt the assistant while it speaks to cancel pending actions."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "saadkamal-opensky",
+  "name": "Opensky",
+  "url": "https://github.com/saadkamal/opensky#readme",
+  "license": "MIT",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": true,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Mac or Windows with bundled speech. Select private AI for local use."
+  },
+  "stars": {
+    "count": 9297,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Live conversation uses a provider. Choose on-device transcription for offline use."
+  },
+  "summary": "Ask for a label on the screen or give a spoken instruction."
+}

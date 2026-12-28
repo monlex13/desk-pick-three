@@ -1,0 +1,31 @@
+{
+  "id": "promptadvisers-hover",
+  "name": "Hover",
+  "url": "https://github.com/promptadvisers/hover#readme",
+  "license": "MIT",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "macOS 14+ is the main target. Windows and Linux Hyprland are experimental."
+  },
+  "stars": {
+    "count": 182,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Some features require a paid model or a subscription."
+  },
+  "summary": "Keep a floating assistant above the app you are using."
+}

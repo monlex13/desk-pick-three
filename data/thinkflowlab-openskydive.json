@@ -1,0 +1,30 @@
+{
+  "id": "thinkflowlab-openskydive",
+  "name": "openSkydive by ThinkFlowLab",
+  "url": "https://github.com/ThinkFlowLab/openSkydive#readme",
+  "license": "Apache-2.0",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Apple silicon with macOS 14+, or Windows 10 build 19041+ on x64. Voice is in preview."
+  },
+  "stars": {
+    "count": 454,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Choose Ollama or a cloud provider."
+  },
+  "summary": "Give a task and track the sequence of actions across apps."
+}

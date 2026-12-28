@@ -1,0 +1,31 @@
+{
+  "id": "walidboulanouar-freefall",
+  "name": "Freefall",
+  "url": "https://github.com/walidboulanouar/freefall#readme",
+  "license": "MIT",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Apple silicon with macOS 14+. Windows and Linux builds are previews."
+  },
+  "stars": {
+    "count": 45733,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Ollama on Mac or a hosted model."
+  },
+  "summary": "Choose guidance or let the assistant operate the selected app."
+}

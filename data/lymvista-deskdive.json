@@ -1,0 +1,30 @@
+{
+  "id": "lymvista-deskdive",
+  "name": "DeskDive",
+  "url": "https://github.com/lymvista/DeskDive#readme",
+  "license": "Apache-2.0",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "modes": [
+    "voice"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Native Rust application. Choose a provider for live voice."
+  },
+  "stars": {
+    "count": 6751,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Local planner options exist. Live audio can require a cloud provider."
+  },
+  "summary": "Use Guide mode to highlight a target while keeping control of the mouse."
+}

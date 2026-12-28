@@ -1,0 +1,28 @@
+{
+  "id": "rikinshah787-open-skydive",
+  "name": "Open Skydive by Rikinshah787",
+  "url": "https://github.com/Rikinshah787/open-skydive#readme",
+  "license": "Apache-2.0",
+  "os": [
+    "macos"
+  ],
+  "modes": [
+    "voice"
+  ],
+  "local": true,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Mac with Ollama and a local vision model."
+  },
+  "stars": {
+    "count": 50,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Local setup is available. Hosted models may charge."
+  },
+  "summary": "Use the microphone to give instructions and pause for a response."
+}

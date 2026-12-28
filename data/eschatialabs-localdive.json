@@ -1,0 +1,31 @@
+{
+  "id": "eschatialabs-localdive",
+  "name": "localdive",
+  "url": "https://github.com/EschatiaLabs/localdive#readme",
+  "license": "Apache-2.0",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": true,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Install Ollama 0.12.11 or newer and download the models first."
+  },
+  "stars": {
+    "count": 697,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "free",
+    "note": "Local models run on your computer."
+  },
+  "summary": "Interrupt a spoken reply and switch to typing in the same bar."
+}

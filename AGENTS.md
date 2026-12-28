@@ -1,0 +1,1 @@
+Use plain HTML, CSS and JavaScript. Keep the picker usable without a third-party service. Check the submission instructions in CONTRIBUTING.md for catalog changes. Run `node tests/test.js` and try an offline choice and a shared URL in a browser before submitting.

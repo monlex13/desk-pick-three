@@ -1,0 +1,29 @@
+{
+  "id": "zqkra-cloudglide",
+  "name": "Cloudglide",
+  "url": "https://github.com/zqkra/cloudglide#readme",
+  "license": "MIT",
+  "os": [
+    "macos"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Apple silicon. Speech recognition runs on the device."
+  },
+  "stars": {
+    "count": 67,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "unknown",
+    "note": "Check your subscription or agent provider."
+  },
+  "summary": "Use a shortcut to type a request or speak to a native Mac assistant."
+}

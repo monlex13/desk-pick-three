@@ -1,0 +1,29 @@
+{
+  "id": "nafisfaysal-openskydive",
+  "name": "OpenSkydive by nafisfaysal",
+  "url": "https://github.com/nafisfaysal/OpenSkydive#readme",
+  "license": "MIT",
+  "os": [
+    "macos"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": true,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "macOS with local speech and text recognition."
+  },
+  "stars": {
+    "count": 198,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Basic commands need no account. Broader tasks can use local or hosted models."
+  },
+  "summary": "Locate a label on the screen and confirm the target before a click."
+}

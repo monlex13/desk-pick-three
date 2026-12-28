@@ -1,0 +1,31 @@
+{
+  "id": "abhishek764-opensky",
+  "name": "OpenSky by Abhishek764",
+  "url": "https://github.com/Abhishek764/opensky#readme",
+  "license": "MIT",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": true,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Install the voice extra for speech. Download local models for offline use."
+  },
+  "stars": {
+    "count": 145,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Local transcription and Ollama or LM Studio are available."
+  },
+  "summary": "Start from a keyboard shortcut and follow the assistant through on-screen captions."
+}

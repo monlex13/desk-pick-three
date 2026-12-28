@@ -1,0 +1,30 @@
+{
+  "id": "kenveroworks-benson",
+  "name": "Benson",
+  "url": "https://github.com/kenveroworks/benson#readme",
+  "license": "MIT",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "modes": [
+    "voice"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Window monitoring on Linux requires X11."
+  },
+  "stars": {
+    "count": 346,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "paid",
+    "note": "Bring a provider key. A subscription option is available on Mac."
+  },
+  "summary": "Ask to watch a window and tell you when a task finishes."
+}

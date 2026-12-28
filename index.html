@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>DeskPickThree | Free alternatives to Skydive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>DeskPickThree</h1>
+  <label class="langbox"><span id="lbl-lang"></span>
+    <select id="lang"></select>
+  </label>
+</header>
+<main>
+  <p id="sub" class="sub"></p>
+  <section class="panel" id="questions">
+    <fieldset><legend id="q-os"></legend><div class="opts" id="o-os"></div></fieldset>
+    <fieldset><legend id="q-where"></legend><div class="opts" id="o-where"></div></fieldset>
+    <fieldset><legend id="q-mode"></legend><div class="opts" id="o-mode"></div></fieldset>
+  </section>
+  <section aria-live="polite">
+    <h2 id="h-res"></h2>
+    <p id="msg" class="msg" hidden></p>
+    <div id="cards" class="cards"></div>
+  </section>
+  <details class="panel" id="contrib">
+    <summary id="h-contrib"></summary>
+    <form id="form" autocomplete="off">
+      <label>id<input name="id" required></label>
+      <label>name<input name="name" required></label>
+      <label>url (https)<input name="url" type="url" required></label>
+      <label>license<input name="license" required></label>
+      <label>summary<input name="summary" required></label>
+      <fieldset><legend>os</legend>
+        <label class="inl"><input type="checkbox" name="os" value="windows">Windows</label>
+        <label class="inl"><input type="checkbox" name="os" value="macos">macOS</label>
+        <label class="inl"><input type="checkbox" name="os" value="linux">Linux</label></fieldset>
+      <fieldset><legend>modes</legend>
+        <label class="inl"><input type="checkbox" name="modes" value="voice">voice</label>
+        <label class="inl"><input type="checkbox" name="modes" value="text">text</label></fieldset>
+      <label class="inl"><input type="checkbox" name="local">local</label>
+      <label>ram_gb<input name="ram_gb" type="number" min="0" step="any"></label>
+      <label>disk_gb<input name="disk_gb" type="number" min="0" step="any"></label>
+      <label>gpu<select name="gpu"><option value="">?</option><option>none</option><option>optional</option><option>required</option></select></label>
+      <label>requirements.notes<input name="notes"></label>
+      <label>stars.count<input name="stars" type="number" min="0" step="1" value="0"></label>
+      <label>stars.date<input name="date" type="date"></label>
+      <label>models_price.kind<select name="kind"><option>unknown</option><option>free</option><option>paid</option><option>mixed</option></select></label>
+      <label>models_price.note<input name="pnote"></label>
+      <button type="submit" id="b-build"></button>
+      <p id="fmsg" class="msg" aria-live="polite"></p>
+      <textarea id="out" readonly rows="10" hidden></textarea>
+      <button type="button" id="b-copy" hidden></button>
+    </form>
+  </details>
+</main>
+<script src="i18n.js"></script>
+<script src="validate.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

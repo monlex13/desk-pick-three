@@ -1,0 +1,29 @@
+{
+  "id": "carbongotfound-altitude",
+  "name": "Altitude",
+  "url": "https://github.com/carbongotfound/altitude#readme",
+  "license": "Apache-2.0",
+  "os": [
+    "macos"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": true,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Mac with Whisper. Spoken responses can use Kokoro."
+  },
+  "stars": {
+    "count": 89,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Choose a local model or a coding assistant subscription."
+  },
+  "summary": "Open a small panel with Option and Space to type or dictate a task."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "fake-demo",
+  "name": "Fake Demo (test only)",
+  "url": "https://example.invalid/fake-demo",
+  "license": "MIT",
+  "os": ["linux", "macos"],
+  "local": true,
+  "modes": ["text", "voice"],
+  "requirements": { "ram_gb": 8, "disk_gb": 5, "gpu": "optional", "notes": "fictional" },
+  "stars": { "count": 123, "date": "2026-12-28" },
+  "models_price": { "kind": "free", "note": "fictional" },
+  "summary": "Fictional record for tests only. Never shown in the site."
+}

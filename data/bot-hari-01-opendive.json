@@ -1,0 +1,28 @@
+{
+  "id": "bot-hari-01-opendive",
+  "name": "Opendive by BOT-HARI-01",
+  "url": "https://github.com/BOT-HARI-01/opendive#readme",
+  "license": "MIT",
+  "os": [
+    "linux"
+  ],
+  "modes": [
+    "voice"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "GNOME Wayland and desktop portal permissions."
+  },
+  "stars": {
+    "count": 150,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "unknown",
+    "note": "Check the chosen live voice provider before use."
+  },
+  "summary": "Give spoken instructions to an assistant that shows where it will click."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "castor639-airglide",
+  "name": "Airglide",
+  "url": "https://github.com/castor639/airglide#readme",
+  "license": "MIT",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Apple silicon with macOS 14+, or Windows 10 version 2004+ on x64."
+  },
+  "stars": {
+    "count": 348,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Basic Mac actions work without a model. Other requests can use an API."
+  },
+  "summary": "Use a menu bar shortcut to ask for a pointer hint or a spoken answer."
+}

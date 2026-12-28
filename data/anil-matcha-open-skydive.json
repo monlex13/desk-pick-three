@@ -1,0 +1,29 @@
+{
+  "id": "anil-matcha-open-skydive",
+  "name": "Open Skydive by Anil Matcha",
+  "url": "https://github.com/Anil-matcha/open-skydive#readme",
+  "license": "MIT",
+  "os": [
+    "macos"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Apple silicon with macOS 14 or newer."
+  },
+  "stars": {
+    "count": 4988,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Choose a local model, provider key or existing subscription."
+  },
+  "summary": "Start a desktop task from a Mac app or from the command line."
+}

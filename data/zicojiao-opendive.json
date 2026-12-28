@@ -1,0 +1,29 @@
+{
+  "id": "zicojiao-opendive",
+  "name": "OpenDive by zicojiao",
+  "url": "https://github.com/zicojiao/opendive#readme",
+  "license": "MIT",
+  "os": [
+    "macos"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Mac prototype with Gemini Live access."
+  },
+  "stars": {
+    "count": 192,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "unknown",
+    "note": "A Gemini key is required. Check your plan."
+  },
+  "summary": "Speak into the microphone or type a task for the active Mac application."
+}

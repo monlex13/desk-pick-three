@@ -1,0 +1,31 @@
+{
+  "id": "valen-team-open-skydive",
+  "name": "Open Skydive by Valen Team",
+  "url": "https://github.com/Valen-Team/open-skydive#readme",
+  "license": "Apache-2.0",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": true,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Built-in English and Mandarin speech. Download a local model for offline use."
+  },
+  "stars": {
+    "count": 824,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "mixed",
+    "note": "Local Ollama or LM Studio, or a cloud provider."
+  },
+  "summary": "Ask for a pointer hint or approve actions as the assistant moves between apps."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "ullrai-openskydive",
+  "name": "OpenSkydive by UllrAI",
+  "url": "https://github.com/UllrAI/OpenSkydive#readme",
+  "license": "Apache-2.0",
+  "os": [
+    "macos"
+  ],
+  "modes": [
+    "voice",
+    "text"
+  ],
+  "local": false,
+  "requirements": {
+    "ram_gb": null,
+    "disk_gb": null,
+    "gpu": null,
+    "notes": "Build the Mac preview on macOS 14+ with Apple silicon."
+  },
+  "stars": {
+    "count": 69,
+    "date": "2026-12-28"
+  },
+  "models_price": {
+    "kind": "unknown",
+    "note": "The demo is free. Live guidance needs an OpenRouter key."
+  },
+  "summary": "Explore a guided chart demo before trying the native Mac preview."
+}
