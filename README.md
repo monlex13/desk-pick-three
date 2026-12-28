@@ -12,7 +12,7 @@ Pick your operating system, whether you need offline use, and voice or text. The
 
 The page filters on your device. It uses no account, analytics, model calls or third-party scripts. The interface supports 21 languages. Program descriptions and the submission form are in English.
 
-The catalog uses [project documentation](SOURCES.md). Entries can cover a subset of platforms, especially for speech. Local support means a documented setup exists. We have not installed or benchmarked the listed applications. Check your chosen provider and permissions before sharing your screen. Stars are dated snapshots used for ordering. They do not measure quality or safety.
+The catalog uses [project documentation](SOURCES.md). Entries can cover a subset of platforms, especially for speech. Local support means a documented setup exists. We have not installed or benchmarked the listed applications. Check your chosen provider and permissions before sharing your screen. The live page refreshes star counts daily at 04:27 UTC. If a refresh fails, the previous page stays available with its original dates. The repository keeps a dated snapshot. Counts determine the order of matching entries. They do not measure quality or safety.
 
 ## Run locally
 
