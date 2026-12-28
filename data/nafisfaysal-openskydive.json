@@ -25,5 +25,6 @@
     "kind": "mixed",
     "note": "Basic commands need no account. Broader tasks can use local or hosted models."
   },
-  "summary": "Locate a label on the screen and confirm the target before a click."
+  "summary": "Locate a label on the screen and confirm the target before a click.",
+  "demo": "https://github.com/nafisfaysal/OpenSkydive/blob/cbc92f4fd0fa374b2f54f3bee4c431bd94816120/docs/previews/practice.gif"
 }

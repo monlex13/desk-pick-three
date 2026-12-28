@@ -23,7 +23,7 @@
   },
   "models_price": {
     "kind": "unknown",
-    "note": "A Gemini key is required. Check your plan."
+    "note": "Gemini Live requires internet and an API key."
   },
   "summary": "Speak into the microphone or type a task for the active Mac application."
 }

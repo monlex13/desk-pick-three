@@ -24,7 +24,8 @@
   },
   "models_price": {
     "kind": "paid",
-    "note": "Bring a provider key. A subscription option is available on Mac."
+    "note": "Bring a provider key or sign in with a supported subscription on Mac."
   },
-  "summary": "Ask to watch a window and tell you when a task finishes."
+  "summary": "Ask to watch a window and tell you when a task finishes.",
+  "demo": "https://github.com/user-attachments/assets/741c644b-6151-4a25-bf29-160ae0257f5a"
 }

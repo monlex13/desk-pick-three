@@ -4,7 +4,7 @@
 
 [Open the picker](https://monlex13.github.io/desk-pick-three/) · [中文](README.zh.md) · [Русский](README.ru.md) · [Add a program](CONTRIBUTING.md)
 
-Pick your operating system, whether you need offline use, and voice or text. The picker shows up to three desktop assistants from a catalog of 20. Copy the address to share your choices.
+Start with the three most starred assistants or browse the full table. Pick your operating system, whether you need offline use, and voice or text. The picker shows up to three desktop assistants from a catalog of 20. Copy the address to share your choices.
 
 **Example** [macOS with offline voice](https://monlex13.github.io/desk-pick-three/#macos/local/voice). Download models before disconnecting. A free application may need a paid model or an existing subscription.
 

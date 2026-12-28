@@ -22,7 +22,7 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Local setup is available. Hosted models may charge."
+    "note": "Use a local vision model with Ollama or provide a key for hosted models."
   },
   "summary": "Use the microphone to give instructions and pause for a response."
 }

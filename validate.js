@@ -20,15 +20,16 @@
     var e = [];
     if (o && o.id === "index") e.push("id: reserved");
     if (!isObj(o)) return ["entry: not an object"];
-    extra(o, KEYS, "", e);
+    extra(o, KEYS.concat("demo"), "", e);
     KEYS.forEach(function (k) { if (!(k in o)) e.push(k + ": missing"); });
     if ("id" in o && !(typeof o.id === "string" && /^[a-z0-9-]{1,64}$/.test(o.id))) e.push("id: bad");
     if ("name" in o && !str(o.name, 1, 80)) e.push("name: bad");
-    if ("url" in o) {
+    for (const field of ["url", "demo"]) {
+      if (!(field in o)) continue;
       try {
-        var url = new URL(o.url);
-        if (url.protocol !== "https:" || url.username || url.password || !/^https:\/\/[^\s]+$/.test(o.url)) e.push("url: must be https");
-      } catch (err) { e.push("url: bad"); }
+        var url = new URL(o[field]);
+        if (url.protocol !== "https:" || url.username || url.password || !/^https:\/\/[^\s]+$/.test(o[field])) e.push(field + ": must be https");
+      } catch (err) { e.push(field + ": bad"); }
     }
     if ("license" in o && !str(o.license, 1, 60)) e.push("license: bad");
     if ("os" in o && !enumArr(o.os, OS)) e.push("os: bad");
@@ -71,9 +72,9 @@
   // prefs: {os, strictLocal (bool), mode}; returns up to 3 best, by stars
   function match(list, prefs) {
     return list.filter(function (p) {
-      return p.os.indexOf(prefs.os) >= 0 &&
+      return (!prefs.os || p.os.indexOf(prefs.os) >= 0) &&
         (!prefs.strictLocal || p.local === true) &&
-        p.modes.indexOf(prefs.mode) >= 0;
+        (!prefs.mode || p.modes.indexOf(prefs.mode) >= 0);
     }).sort(function (a, b) { return b.stars.count - a.stars.count || (a.id < b.id ? -1 : 1); }).slice(0, 3);
   }
   var api = { validateEntry: validateEntry, match: match };

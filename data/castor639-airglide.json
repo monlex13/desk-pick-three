@@ -24,7 +24,8 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Basic Mac actions work without a model. Other requests can use an API."
+    "note": "Basic Mac actions need no key. Other requests can use a provider key."
   },
-  "summary": "Use a menu bar shortcut to ask for a pointer hint or a spoken answer."
+  "summary": "Use a menu bar shortcut to ask for a pointer hint or a spoken answer.",
+  "demo": "https://github.com/user-attachments/assets/db482a0a-c138-4742-be3a-e120964447fd"
 }

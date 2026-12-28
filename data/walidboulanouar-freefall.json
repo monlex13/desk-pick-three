@@ -25,7 +25,8 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Ollama on Mac or a hosted model."
+    "note": "On Mac, choose Ollama without a key. Hosted models use a provider key."
   },
-  "summary": "Choose guidance or let the assistant operate the selected app."
+  "summary": "Choose guidance or let the assistant operate the selected app.",
+  "demo": "https://github.com/walidboulanouar/freefall/blob/9c899c04a16f013cac4e5ec325580dcf4c4253e4/assets/freefall-hook-talk-small.gif"
 }

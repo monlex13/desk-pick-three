@@ -48,3 +48,12 @@ for (const os of ["windows", "linux", "macos"]) {
 }
 assert(T.validateEntry({...fake, id:"index"}).length > 0);
 console.log("Checked", ids.length, "entries and 12 filter combinations");
+assert.deepEqual(T.match(many, {}).map(x => x.id), ["p4", "p3", "p2"]);
+for (const prefs of [{os:"linux"}, {mode:"voice"}, {strictLocal:true}, {mode:"text",os:"windows"}]) {
+  const expected = catalog.filter(x => (!prefs.os || x.os.includes(prefs.os)) &&
+    (!prefs.mode || x.modes.includes(prefs.mode)) && (!prefs.strictLocal || x.local));
+  expected.sort((a,b) => b.stars.count - a.stars.count || a.id.localeCompare(b.id));
+  assert.deepEqual(T.match(catalog, prefs), expected.slice(0,3));
+}
+assert.deepEqual(T.validateEntry({...fake, demo:"https://example.org/demo"}), []);
+assert(T.validateEntry({...fake, demo:"javascript:void(0)"}).length);

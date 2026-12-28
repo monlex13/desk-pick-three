@@ -23,7 +23,7 @@
   },
   "models_price": {
     "kind": "unknown",
-    "note": "Check your subscription or agent provider."
+    "note": "Choose a subscription, a provider key or a local agent."
   },
   "summary": "Use a shortcut to type a request or speak to a native Mac assistant."
 }

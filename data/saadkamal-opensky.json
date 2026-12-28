@@ -24,7 +24,8 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Live conversation uses a provider. Choose on-device transcription for offline use."
+    "note": "Private AI runs without a key after setup. Live conversation uses a provider."
   },
-  "summary": "Ask for a label on the screen or give a spoken instruction."
+  "summary": "Ask for a label on the screen or give a spoken instruction.",
+  "demo": "https://github.com/saadkamal/opensky/blob/97a7d1546070ab07b2663bea89b446e06c5286ef/docs/demo/opensky.gif"
 }

@@ -149,6 +149,11 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 280
+    },
+    "demo": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "description": "Optional demonstration linked by the maintainer"
     }
   }
 }

@@ -22,7 +22,8 @@
   },
   "models_price": {
     "kind": "unknown",
-    "note": "Check the chosen live voice provider before use."
+    "note": "Live voice requires internet and a provider key."
   },
-  "summary": "Give spoken instructions to an assistant that shows where it will click."
+  "summary": "Give spoken instructions to an assistant that shows where it will click.",
+  "demo": "https://github.com/BOT-HARI-01/opendive/blob/35aa61da877b022552951b30d9ffcd4a3df2afa8/docs/demo/opendive-demo.mp4"
 }

@@ -24,7 +24,8 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Local planner options exist. Live audio can require a cloud provider."
+    "note": "Local Ollama needs no paid key. Live voice may require an online provider."
   },
-  "summary": "Use Guide mode to highlight a target while keeping control of the mouse."
+  "summary": "Use Guide mode to highlight a target while keeping control of the mouse.",
+  "demo": "https://github.com/lymvista/DeskDive/blob/ed4c9b4237c54872a4df175cd3683f4c4a141181/assets/deskdive-demo.gif"
 }

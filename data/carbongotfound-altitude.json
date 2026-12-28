@@ -23,7 +23,8 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Choose a local model or a coding assistant subscription."
+    "note": "Choose a local model or a supported subscription without a separate API key."
   },
-  "summary": "Open a small panel with Option and Space to type or dictate a task."
+  "summary": "Open a small panel with Option and Space to type or dictate a task.",
+  "demo": "https://github.com/carbongotfound/altitude/blob/0b153ae7fc299bc3f0fba577638c747d787062de/docs/media/altitude-demo.gif"
 }

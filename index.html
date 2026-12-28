@@ -4,34 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Compare desktop assistants by operating system, offline use, voice and text. Check model costs, demos and GitHub stars.">
 <title>DeskPickThree | Free alternatives to Skydive</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <h1>DeskPickThree</h1>
+  <div class="brand"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M7 10h18M7 16h13M7 22h8" stroke="#181614" stroke-width="3"/></svg>DeskPickThree</div>
   <label class="langbox"><span id="lbl-lang"></span>
     <select id="lang"></select>
   </label>
 </header>
 <main>
-  <p id="sub" class="sub"></p>
+  <h1 id="sub">Free alternatives to Skydive</h1>
+  <p id="intro">Skydive helps you control your computer by voice. Compare other desktop assistants by system, offline support and input.</p>
   <section class="panel" id="questions">
     <fieldset><legend id="q-os"></legend><div class="opts" id="o-os"></div></fieldset>
     <fieldset><legend id="q-where"></legend><div class="opts" id="o-where"></div></fieldset>
     <fieldset><legend id="q-mode"></legend><div class="opts" id="o-mode"></div></fieldset>
   </section>
   <section aria-live="polite">
-    <h2 id="h-res"></h2>
+    <div class="heading"><h2 id="h-res"></h2><button id="reset" type="button" hidden></button></div>
     <p id="msg" class="msg" hidden></p>
     <div id="cards" class="cards"></div>
   </section>
+  <div class="actions">
+    <button id="add" type="button" aria-controls="contrib" aria-expanded="false" hidden></button>
+    <a href="https://github.com/monlex13/desk-pick-three" id="star">☆ Star on GitHub</a>
+  </div>
   <details class="panel" id="contrib">
     <summary id="h-contrib"></summary>
     <form id="form" autocomplete="off">
       <label>id<input name="id" required></label>
       <label>name<input name="name" required></label>
       <label>url (https)<input name="url" type="url" required></label>
+      <label>demo (https, optional)<input name="demo" type="url"></label>
       <label>license<input name="license" required></label>
       <label>summary<input name="summary" required></label>
       <fieldset><legend>os</legend>
@@ -56,6 +63,13 @@
       <button type="button" id="b-copy" hidden></button>
     </form>
   </details>
+  <section id="directory">
+    <h2 id="all">All assistants</h2>
+    <table aria-labelledby="all">
+      <thead><tr><th id="name">Program</th><th id="system">System</th><th id="lic">License</th><th id="counts">Stars</th></tr></thead>
+      <tbody id="rows"><!-- catalog --></tbody>
+    </table>
+  </section>
 </main>
 <script src="i18n.js"></script>
 <script src="validate.js"></script>

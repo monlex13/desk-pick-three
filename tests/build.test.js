@@ -29,3 +29,14 @@ test("fail closed on API errors or a changed repository", async () => {
     await assert.rejects(refresh(old, request, date), /Unexpected/);
   }
 });
+
+test("the published table has readable entries and safely encodes user text", () => {
+  const {catalogHTML} = require("../build.js");
+  const sample = require("./fixtures/fake-entry.json");
+  const title = 'One <two> & "three" $&';
+  const page = catalogHTML("<tbody><!-- catalog --></tbody>", [{...sample, name:title}]);
+  assert.match(page, /One &lt;two&gt; &amp; &quot;three&quot; \$&amp;<\/a>/);
+  assert(!page.includes("<two>"));
+  assert.throws(() => catalogHTML("<!-- catalog -->", [{...sample, demo:"http://example.org"}]));
+  assert.throws(() => catalogHTML("<tbody></tbody>", [sample]));
+});

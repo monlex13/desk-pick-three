@@ -23,7 +23,8 @@
   },
   "models_price": {
     "kind": "unknown",
-    "note": "The demo is free. Live guidance needs an OpenRouter key."
+    "note": "The preview runs without a key. Live guidance needs an OpenRouter key."
   },
-  "summary": "Explore a guided chart demo before trying the native Mac preview."
+  "summary": "Explore a guided chart demo before trying the native Mac preview.",
+  "demo": "https://openskydive.run/"
 }

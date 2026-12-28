@@ -25,7 +25,8 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Local Ollama or LM Studio, or a cloud provider."
+    "note": "Run Ollama or LM Studio without a cloud key, or connect a provider."
   },
-  "summary": "Ask for a pointer hint or approve actions as the assistant moves between apps."
+  "summary": "Ask for a pointer hint or approve actions as the assistant moves between apps.",
+  "demo": "https://github.com/Valen-Team/open-skydive/blob/0cc0dd651957f7935f2f077c19a5b022994955a1/docs/media/quote-to-draft-en.gif"
 }

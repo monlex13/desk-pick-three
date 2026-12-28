@@ -25,7 +25,7 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Local transcription and Ollama or LM Studio are available."
+    "note": "Use local transcription and Ollama or LM Studio without a provider key."
   },
   "summary": "Start from a keyboard shortcut and follow the assistant through on-screen captions."
 }

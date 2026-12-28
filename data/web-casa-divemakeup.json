@@ -24,7 +24,7 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Local planning is possible. Check live voice costs separately."
+    "note": "Local planning is possible. Check the key and costs for your live voice provider."
   },
   "summary": "Choose a visual hint to follow a task one step at a time."
 }

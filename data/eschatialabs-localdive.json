@@ -25,7 +25,8 @@
   },
   "models_price": {
     "kind": "free",
-    "note": "Local models run on your computer."
+    "note": "Ollama runs locally without a provider key."
   },
-  "summary": "Interrupt a spoken reply and switch to typing in the same bar."
+  "summary": "Interrupt a spoken reply and switch to typing in the same bar.",
+  "demo": "https://github.com/user-attachments/assets/b92372a7-d7c9-4b97-8861-c4478f78353d"
 }

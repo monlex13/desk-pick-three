@@ -24,7 +24,8 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Choose Ollama or a cloud provider."
+    "note": "Use a local model or a cloud provider with its own API key."
   },
-  "summary": "Give a task and track the sequence of actions across apps."
+  "summary": "Give a task and track the sequence of actions across apps.",
+  "demo": "https://github.com/ThinkFlowLab/openSkydive/blob/f255080d1835e37575ce25add36073c731930b1d/assets/demo/vs-click-test.gif"
 }

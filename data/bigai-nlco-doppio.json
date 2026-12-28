@@ -22,7 +22,7 @@
   },
   "models_price": {
     "kind": "unknown",
-    "note": "Configure the decision and speech providers separately."
+    "note": "Choose speech and decision providers separately. OpenRouter requires a key."
   },
   "summary": "Interrupt the assistant while it speaks to cancel pending actions."
 }

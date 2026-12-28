@@ -25,7 +25,7 @@
   },
   "models_price": {
     "kind": "mixed",
-    "note": "Some features require a paid model or a subscription."
+    "note": "Use a provider key or a supported subscription. Features may cost extra."
   },
   "summary": "Keep a floating assistant above the app you are using."
 }
